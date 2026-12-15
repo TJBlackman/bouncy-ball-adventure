@@ -1,0 +1,30 @@
+{
+  "name": "bouncy-ball-adventure",
+  "version": "1.0.0",
+  "description": "A 3D rolling adventure through twelve worlds, playable offline.",
+  "scripts": {
+    "test": "node --test",
+    "dev": "vite",
+    "art": "node art.mjs",
+    "build": "vite build && node cache.mjs",
+    "start": "vite preview --port 4177 --strictPort",
+    "check": "node qa/check.mjs",
+    "format": "prettier --write src qa/*.mjs qa/*.js *.mjs *.js index.html",
+    "deploy": "npm run build && wrangler deploy",
+    "verify": "node qa/verify.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource/lilita-one": "^5.3.1",
+    "@fontsource/nunito": "^5.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0",
+    "prettier": "^3.10.3",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.4"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+qa/*.png
+*.log
+
+.wrangler/
+.dev.vars*
+.env*
